@@ -12,3 +12,9 @@ function getComputerChoice(){
     }
 }
 console.log(getComputerChoice())
+
+function getHumanChoice(){
+    let option=prompt("Enter either rock, paper or scissors")
+    return option
+}
+console.log(getHumanChoice())
