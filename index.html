@@ -1,11 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
+    <div id="heading">
+        <div id="intro">Welcome to Rock Paper Scissors</div>
+        <br>
+        <ul id="list">
+            <li> 3 weapons </li>
+            <li> 5 chances </li>
+            <li> 1 winner</li>
+        </ul>
+    </div>
+    <div id="middle"><span id="texts">Go for your pick! </span> Rock beats Scissors,
+    Scissors beat Paper, Paper beats Rock </div>
+    <div id="end">
+        <button data-choice="rock"><span class="text">Rock</span></button>
+        <button data-choice="paper"><span class="text">Paper</span></button>
+        <button data-choice="scissors"><span class="text">Scissors</span></button>
+    </div>
+    <div id="scoreboard"></div>
     <script src="index.js"></script>
 </body>
+
 </html>
